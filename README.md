@@ -22,4 +22,4 @@ Open `amazon_kitchenware.ipynb` from the repository folder and run the cells in 
 
 ## License
 
-Apache-2.0. See `LICENSE`.
+MIT. See `LICENSE`.
